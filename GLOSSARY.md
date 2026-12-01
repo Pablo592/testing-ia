@@ -71,6 +71,18 @@ _Avoid_: Presentación, estado
 Cantidad de cada **Vianda** fresca a cocinar para una fecha de entrega, según los Pedidos.
 _Avoid_: Comanda, orden de producción, plan de producción
 
+**Receta**:
+Insumos y cantidad de cada uno necesarios para elaborar una unidad de una **Vianda**; cada **Vianda** tiene una sola. Se define en el mapa de Recetas.
+_Avoid_: Ficha técnica, fórmula, escandallo
+
+**Insumo**:
+Materia prima que la cocina usa para elaborar **Viandas** y que se descuenta al cocinar, no al entregar.
+_Avoid_: Ingrediente, materia prima, mercadería
+
+**Inactivar**:
+Dejar de usar un **Producto**, **Cliente**, **Zona de reparto** o **Categoría** sin borrarlo, porque algo ya lo referencia; solo se borra lo que nunca se usó.
+_Avoid_: Eliminar, dar de baja, archivar
+
 **Etiqueta dietaria**:
 Aptitud alimentaria fija que puede tener una **Vianda**: sin TACC, vegetariana o vegana.
 _Avoid_: Alérgeno, tag, apto
