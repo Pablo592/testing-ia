@@ -93,6 +93,24 @@ _Avoid_: Promoción, bonificación, rebaja
 Lo que el **Cliente** debe por un **Pedido**: la suma de cantidad por **Precio congelado** de cada línea, menos el **Descuento**, más el **Costo de envío** si corresponde.
 _Avoid_: Total, monto, precio del pedido
 
+### Cobros
+
+**Cobro**:
+Dinero que un **Cliente** le paga a la empresa, registrado a su nombre y no a un **Pedido** en particular.
+_Avoid_: Pago, cobranza, ingreso
+
+**Medio de pago**:
+Forma en que se hizo un **Cobro**: Efectivo, Transferencia o Mercado Pago.
+_Avoid_: Forma de pago, método de pago
+
+**Anular**:
+Dejar sin efecto un **Cobro** mal registrado, con un motivo; el **Cobro** anulado no se borra pero deja de contar para el **Saldo**. Solo lo hace el **Administrador**.
+_Avoid_: Borrar, revertir, eliminar
+
+**Saldo**:
+Lo que un **Cliente** debe a la empresa: la suma de los **Importes** de sus **Pedidos** **Entregados** menos la suma de sus **Cobros**. Si es negativo, el **Cliente** tiene saldo a favor.
+_Avoid_: Deuda, cuenta, balance
+
 ### Pedidos
 
 **Pedido**:
